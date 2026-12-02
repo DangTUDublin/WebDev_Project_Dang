@@ -3,7 +3,7 @@
     <head>
         <link rel="stylesheet" href="./css/style.css">
 
-        <script rel="jsscripter" href="./js/script.js"></script>
+        <script defer src="./js/script.js"></script>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Lucas Snow</title>
@@ -19,8 +19,11 @@
             <table>
             <tr>
                 <th>
-                    <button class="styled-button" type="btton-styled" href="./about.html">About</button>
-                    <button class="styled-button" type="btton-styled" href="./about.html">Contact</button>                    
+                    <a class="styled-button" type="button-styled" href="./index.html">Homepage</button>
+                    
+                    <a class="styled-button" type="button-styled" href="./contact.html">Contact</button> 
+                    
+                    <a class="styled-button" type="button-styled" href="./about.html">About</button>
                 </th>
             </tr>
             
@@ -68,6 +71,18 @@
             <article class="dealdescriptor" href="https://en.wikipedia.org/wiki/Mount_Pleasant,_Vancouver">
                 <p>Mount Pleasant Ski Tour only $5999/week for a limited time only!</p>
                 <p>For more details talk to our travel agents!</p>
+
+                <div id="tourFacts" class="extra facts hidden">Mount Pleasant is a neighbourhood of Brampton, Ontario, Canada, located in the northwestern portion of the city. Historically, the community was a rural hamlet surrounded by agricultural lands. Since the Mount Pleasant GO Station opened in 2005, the area has experienced rapid suburban growth. Also, retail amenities have opened in the area.</div>
+
+                <!--Note: This button is connected to a js function about hidden button-->
+                <button
+                    id="learnMoreButton"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="tourFacts">
+                Learn more!
+                </button>
+
             </article>
 
             <h3 id="destination-title">Finnish Sauna tour</h3>
@@ -77,9 +92,17 @@
             <article class="dealdescriptor">
                 <p>Immerse yourself with hot sauna package! Starting from $599</p>
                 <p>Available exclusively on Lucas Snow!</p>
+
+                <body>Finnish sauna culture was inscribed on the UNESCO Intangible Cultural Heritage Lists at the 17 December 2020 meeting of the UNESCO Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage. In the case of Estonia, the smoke sauna tradition in Võrumaa was added on the UNESCO Intangible Cultural Heritage Lists in 2014. As authorized by the state, the Finnish Heritage Agency commits, together with Finnish sauna communities and promoters of the sauna culture, to safeguard the vitality of the sauna tradition and to highlight its importance as part of customs and wellbeing. The word sauna itself is of Finnish origin.</body>
             </article>
 
             <table>
+
+                <h3>Subscribe to our newsletter!</h3>
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" style="width: 50vw;">
+                <input type="submit" style="width: 60px;">
+                <label for="consent">I consent to subscribing to deals and promotions!</label><br>
 
                 <h2>Contact us!</h2>
                 <tr>
